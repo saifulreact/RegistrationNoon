@@ -1,0 +1,50 @@
+body {
+  background: rgb(222, 182, 182);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all linear .3s;
+}
+
+h1 {
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: red;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+h1:hover::after {
+  width: 132px;
+  opacity: 1;
+}
+
+.main_div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+  background: #8CE4FF;
+  border-radius: 10px;
+  border: 3px solid #435663;
+  border-top: none;
+}
+
+input {
+  border: none;
+}
+
+button {
+  padding: 30px 200px;
+  background: #87BAC3;
+  border-radius: 10px;
+  border: 1px solid black;
+}
